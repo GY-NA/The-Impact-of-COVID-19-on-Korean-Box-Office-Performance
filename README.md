@@ -1,1 +1,0 @@
-# Public_version_The-Impact-of-COVID-19-on-Korean-Box-Office-Performance
