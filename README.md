@@ -1,5 +1,5 @@
 # The Impact of COVID-19 on Korean Box Office Performance
-> This research was published in Culture·Business·Technology.
+> This study is published in the journal "Culture·Business·Technology", available at https://doi.org/10.54385/cbt.2026.6.2.33
 
 ## Research Summary
 This study empirically investigates the impact of the COVID-19 pandemic on the Korean theatrical film market. To control for external factors affecting box-office performance, we first extracted the intrinsic preference of individual films using a multiple regression model and then analyzed the determinants of film success based on these intrinsic preference measures. 
